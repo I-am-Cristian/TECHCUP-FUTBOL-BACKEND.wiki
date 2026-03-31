@@ -141,7 +141,7 @@ Los requerimientos no funcionales describen las características de calidad, res
 
 ## 📊 6. Diagramas
  
-- [Diagrama de Contexto](https://github.com/I-am-Cristian/TECHCUP-FUTBOL-BACKEND/blob/develop/docs/images/DiagramaContexto.png)
+- ![Diagrama de Contexto](https://github.com/I-am-Cristian/TECHCUP-FUTBOL-BACKEND/blob/develop/docs/images/DiagramaContexto.png)
 - Diagrama de Clases UML *(en construcción)*
 - Diagramas de Casos de Uso *(en construcción)*
 - [Mockup y flujo de navegación](https://enjoy-slush-87404811.figma.site/)
