@@ -1,6 +1,6 @@
 Welcome to the TECHCUP-FUTBOL-BACKEND wiki!
 # ⚽ TECHCUP FÚTBOL
-## Software Requirements Specification (SRS)
+## Especificación de requisitos de software
 
 Plataforma digital para la gestión del torneo semestral de fútbol del programa de Ingeniería de Sistemas, Inteligencia Artificial, Ciberseguridad y Estadística de la Escuela Colombiana de Ingeniería Julio Garavito.
 
