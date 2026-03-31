@@ -135,7 +135,7 @@ El sistema incluirá los siguientes diagramas de diseño:
 
 ##  Diagrama de contexto:
 
-![DiagramaContexto](docs/images/DiagramaContexto.png)
+![DiagramaContexto](https://github.com/I-am-Cristian/TECHCUP-FUTBOL-BACKEND/blob/develop/docs/images/DiagramaContexto.png)
 - Diagramas UML
 - Diagramas de casos de uso
 
