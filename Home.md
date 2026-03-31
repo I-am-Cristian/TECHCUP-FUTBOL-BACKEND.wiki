@@ -648,7 +648,7 @@ Los requerimientos no funcionales describen las características de calidad, res
 
 ---
 
-## 📊 6. Diagramas
+## 📊 5. Diagramas
  
 - 
 ![Diagrama de Contexto](https://github.com/I-am-Cristian/TECHCUP-FUTBOL-BACKEND/blob/develop/docs/images/DiagramaContexto.png)
