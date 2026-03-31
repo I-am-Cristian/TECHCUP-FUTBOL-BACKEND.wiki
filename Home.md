@@ -1,4 +1,4 @@
-Welcome to the TECHCUP-FUTBOL-BACKEND wiki!
+¡Bienvenido a la wiki de la TECHCUP-FUTBOL!
 # ⚽ TECHCUP FÚTBOL
 ## Especificación de requisitos de software
 
