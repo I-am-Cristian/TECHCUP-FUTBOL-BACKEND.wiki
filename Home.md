@@ -69,88 +69,99 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 | ID | Requerimiento |
 |----|---------------|
-| RF-01 | El sistema permite al organizador crear y gestionar un torneo. |
-| RF-02 | El sistema permite a un capitán inscribir a su equipo a un torneo. |
-| RF-03 | El sistema permite consultar información del torneo y sus partidos. |
-| RF-04 | El sistema permite registrar el pago mediante comprobante. |
-| RF-06 | El sistema define automáticamente los partidos de fase de grupos. |
-| RF-10 | El sistema permite al árbitro consultar información de partidos. |
-| RF-11 | El sistema no permite cambiar integrantes de un equipo en torneo activo. |
-| RF-12 | El capitán puede organizar su equipo antes de un partido. |
-| RF-13 | Solo equipos con pago aprobado participan en el torneo. |
-| RF-14 | El capitán puede subir comprobante de pago. |
-| RF-15 | El organizador recibe notificación de nuevos comprobantes. |
-| RF-16 | Los usuarios pueden consultar alineaciones de equipos. |
-| RF-17 | Los capitanes pueden buscar jugadores para su equipo. |
-| RF-18 | Un usuario puede registrarse como jugador. |
-| RF-19 | Un usuario puede registrarse como capitán. |
-| RF-20 | El organizador puede iniciar y finalizar un torneo. |
-| RF-21 | El organizador puede definir reglamento, fechas importantes, horarios de partidos, canchas y sanciones del torneo. |
-| RF-22 | El organizador puede cambiar el estado de un pago (Pendiente, En revisión, Aprobado, Rechazado). |
-| RF-23 | El organizador puede registrar el marcador, goleadores y tarjetas de un partido. |
-| RF-24 | El sistema genera automáticamente las llaves eliminatorias (cuartos, semifinal y final). |
-| RF-25 | El sistema muestra la tabla de posiciones con partidos jugados, ganados, empatados, perdidos, goles a favor, goles en contra, diferencia de gol y puntos. |
-| RF-26 | El capitán puede crear un equipo asignándole nombre, escudo y colores de uniforme. |
-| RF-27 | El capitán puede invitar jugadores a su equipo. |
-| RF-28 | Un jugador puede aceptar o rechazar una invitación a un equipo. |
-| RF-29 | Un jugador puede crear su perfil deportivo indicando posición, número dorsal y foto. |
-| RF-30 | Un jugador puede marcarse como disponible para ser contactado por capitanes. |
-| RF-31 | El sistema permite consultar estadísticas del torneo: máximos goleadores, historial de partidos y resultados por equipo. |
-| RF-32 | El administrador tiene control total sobre el sistema. |
+| RF-01 | El sistema permite a un visitante registrarse con correo institucional (`@escuelaing.edu.co`) o con correo personal de Gmail (`@gmail.com`). |
+| RF-02 | El sistema permite a un usuario autenticarse con correo y contraseña, generando un token JWT para gestionar su sesión. |
+| RF-03 | El sistema permite a un usuario cerrar su sesión, invalidando su token activo. |
+| RF-04 | El sistema permite al administrador listar, inactivar y cambiar el rol de cualquier usuario. |
+| RF-05 | El sistema registra en un log de auditoría las acciones clave de los usuarios: inicio de sesión, cambio de estado de pago, cambio de roles y modificación de resultados de partidos. |
+| RF-06 | El sistema permite a un jugador registrado crear su perfil deportivo indicando posición de juego, número dorsal y semestre (si es estudiante). |
+| RF-07 | El sistema permite a un jugador actualizar su perfil deportivo en cualquier momento. |
+| RF-08 | El sistema permite a un jugador subir una foto de perfil en formato JPG, PNG o PDF con un tamaño máximo de 5 MB. |
+| RF-09 | El sistema permite a un jugador sin equipo marcarse como disponible para ser contactado por capitanes. |
+| RF-10 | El sistema permite a los capitanes buscar jugadores disponibles filtrando por posición de juego y semestre. |
+| RF-11 | El sistema permite a un jugador registrado crear un equipo, asignándole nombre, escudo y colores de uniforme, adquiriendo automáticamente el rol de capitán de ese equipo. |
+| RF-12 | El sistema permite al capitán invitar jugadores a su equipo. |
+| RF-13 | El sistema permite a un jugador aceptar o rechazar una invitación para unirse a un equipo. |
+| RF-14 | El sistema valida que un equipo tenga mínimo 7 y máximo 12 jugadores, y que más de la mitad pertenezcan a los programas definidos. |
+| RF-15 | El sistema no permite que un jugador pertenezca a más de un equipo simultáneamente. |
+| RF-16 | El sistema permite a cualquier usuario consultar los integrantes y la información de cualquier equipo participante. |
+| RF-17 | El sistema permite al capitán organizar la alineación de su equipo antes de cada partido, seleccionando 7 titulares y marcando el resto como reservas. |
+| RF-18 | El sistema no permite realizar cambios en los integrantes de un equipo una vez el torneo se encuentra en estado **Activo** o **En Progreso**. |
+| RF-19 | El sistema permite al organizador crear un torneo con su información básica: nombre, fecha inicial, fecha final, cantidad de equipos y costo por equipo. El torneo se crea en estado **Borrador**. |
+| RF-20 | El sistema permite al organizador definir el reglamento, fechas importantes, horarios de partidos, canchas y sanciones del torneo. |
+| RF-21 | El sistema permite al organizador cambiar el estado del torneo a través de su ciclo de vida: Borrador → Activo → En Progreso → Finalizado. |
+| RF-22 | El sistema solo permite iniciar un torneo si existen al menos dos equipos con pago en estado **Aprobado**. |
+| RF-23 | El sistema permite a cualquier usuario autenticado consultar la información pública del torneo: reglamento, fechas, equipos participantes y calendario de partidos. |
+| RF-24 | El sistema permite al capitán inscribir su equipo en un torneo activo subiendo el comprobante de pago. La inscripción inicia en estado **Pendiente**. |
+| RF-25 | El sistema permite al organizador consultar una bandeja con los comprobantes de pago pendientes de revisión. |
+| RF-26 | El sistema permite al organizador cambiar el estado de una inscripción: Pendiente → En Revisión → Aprobado / Rechazado. |
+| RF-27 | El sistema registra en el log de auditoría cada cambio de estado de una inscripción, con marca de tiempo y el usuario que realizó la acción. |
+| RF-28 | Solo los equipos con inscripción en estado **Aprobado** podrán participar en el torneo. |
+| RF-29 | El sistema genera automáticamente los partidos de la fase de grupos al iniciar el torneo. |
+| RF-30 | El sistema permite al organizador asignar un árbitro a cada partido. |
+| RF-31 | El sistema permite al árbitro consultar los detalles de los partidos que tiene asignados: fecha, hora, cancha y equipos. |
+| RF-32 | El sistema permite al organizador registrar el marcador, goleadores y tarjetas (amarillas y rojas) de un partido. |
+| RF-33 | El sistema permite a cualquier usuario consultar las alineaciones de los equipos participantes en un partido. |
+| RF-34 | El sistema calcula y actualiza automáticamente la tabla de posiciones al registrar el resultado de un partido, mostrando: partidos jugados, ganados, empatados, perdidos, goles a favor, goles en contra, diferencia de gol y puntos. |
+| RF-35 | El sistema genera automáticamente las llaves eliminatorias (cuartos de final, semifinal y final) al activar la fase eliminatoria del torneo. |
+| RF-36 | El sistema permite consultar las estadísticas del torneo: máximos goleadores, historial de partidos y resultados por equipo. |
+| RF-37 | El sistema permite al administrador consultar el log de auditoría con todas las acciones registradas. |
 
 ---
 
-# 🧩 4. Requerimientos No Funcionales
-
-Los requerimientos no funcionales describen las características técnicas y de calidad del sistema.
-
-| Código | Nombre | Categoría | Descripción |
-|--------|--------|-----------|-------------|
-| RNF-001 | Restricción de acceso por dominio | Seguridad | El sistema debe garantizar que solo usuarios con correo verificado (@escuelaing.edu.co o @gmail.com) puedan acceder. Ninguna sesión puede iniciarse sin verificación del dominio del correo. |
-| RNF-002 | Tokens de sesión seguros | Seguridad | El sistema debe gestionar sesiones mediante tokens firmados (JWT), con expiración configurable. Las sesiones deben invalidarse al cerrar sesión o al detectar inactividad prolongada. |
-| RNF-003 | Control de roles y permisos (RBAC) | Seguridad | El sistema debe implementar control de acceso basado en roles (RBAC) para restringir las funcionalidades según el tipo de usuario: Estudiante, Capitán, Organizador, Árbitro y Administrador. |
-| RNF-004 | Registro de acciones (Auditoría) | Seguridad | El sistema debe registrar las acciones relevantes realizadas por los usuarios (quién, qué, cuándo) para fines de auditoría y trazabilidad. Los registros no pueden ser modificados ni eliminados por usuarios regulares. |
-| RNF-005 | Backend Spring Boot por capas | Arquitectura | El backend debe desarrollarse con Spring Boot separado por capas: controladores, adaptadores, lógica y datos. |
-| RNF-006 | API REST | Arquitectura | El sistema debe exponer sus funcionalidades mediante una API REST desarrollada con Spring Boot, siguiendo convenciones estándar de verbos HTTP y códigos de respuesta. |
-| RNF-007 | Frontend React con TypeScript | Arquitectura | El frontend debe desarrollarse como una aplicación web utilizando React con TypeScript. |
-| RNF-008 | Base de datos PostgreSQL | Arquitectura | El sistema debe utilizar PostgreSQL como motor de base de datos relacional. |
-| RNF-009 | Diseño responsive | Usabilidad | La interfaz web debe ser responsive y adaptarse a dispositivos móviles para facilitar el acceso desde cualquier dispositivo. |
-| RNF-010 | Actualización automática de estadísticas | Rendimiento | La tabla de posiciones y las estadísticas deben recalcularse automáticamente al registrar un resultado, sin intervención manual del organizador. |
-| RNF-011 | Despliegue en contenedores Docker | Portabilidad | El sistema debe estar completamente dockerizado, con contenedores independientes para el backend, frontend y base de datos, orquestados mediante Docker Compose para facilitar su despliegue en cualquier entorno. |
-| RNF-012 | Tiempo de respuesta de la API | Rendimiento | Los endpoints de consulta frecuente (tabla de posiciones, lista de partidos, búsqueda de jugadores) deben responder en menos de 2 segundos bajo condiciones normales de uso. |
-| RNF-013 | Validación de integridad de datos | Arquitectura | El sistema debe aplicar validaciones en capa de negocio y en base de datos para garantizar la integridad referencial: un jugador no puede pertenecer a dos equipos simultáneamente, el número de jugadores por equipo debe estar entre 7 y 12, y más de la mitad deben pertenecer a los programas definidos. |
-| RNF-014 | Gestión segura de comprobantes | Seguridad | Los archivos de comprobante de pago subidos por los capitanes deben almacenarse de forma segura, accesibles únicamente por el organizador y el Administrador. No deben ser públicamente accesibles mediante URL directa. |
-| RNF-015 | Mantenibilidad del código | Mantenibilidad | El código debe seguir los patrones de diseño definidos por el equipo, estar documentado en sus componentes principales y estructurado con Maven, facilitando la incorporación de nuevos integrantes al proyecto. |
-| RNF-016 | Disponibilidad durante periodo activo | Disponibilidad | El sistema debe estar disponible durante todo el periodo activo del torneo (estado "En progreso"). Las caídas no planificadas deben ser recuperables sin pérdida de datos. |
-| RNF-017 | Generación automática de llaves | Rendimiento | La generación de llaves eliminatorias (cuartos, semifinal, final) debe ejecutarse de forma automática e inmediata al activar la fase eliminatoria, sin tiempos de espera perceptibles por el organizador. |
-| RNF-018 | Trazabilidad del estado de inscripción | Seguridad | Cada cambio de estado de un pago (Pendiente → En revisión → Aprobado / Rechazado) debe quedar registrado con marca de tiempo y el usuario que realizó la acción, garantizando trazabilidad completa del proceso. |
-
-
----
-
-# 📊 5. Diagramas
-
-El sistema incluirá los siguientes diagramas de diseño:
-
-
-##  Diagrama de contexto:
-
-![DiagramaContexto](https://github.com/I-am-Cristian/TECHCUP-FUTBOL-BACKEND/blob/develop/docs/images/DiagramaContexto.png)
-- Diagramas UML
-- Diagramas de casos de uso
-
-Estos diagramas permitirán comprender las interacciones entre el sistema y sus actores.
+## 🧩 4. Requerimientos No Funcionales
+ 
+Los requerimientos no funcionales describen las características de calidad, restricciones técnicas y atributos del sistema.
+ 
+| Código | Nombre | Descripción |
+|--------|--------|-------------|
+| RNF-001 | Restricción de acceso por dominio | El sistema debe garantizar que solo usuarios con correo verificado (`@escuelaing.edu.co` o `@gmail.com`) puedan registrarse y acceder. Ninguna sesión puede iniciarse sin verificación del dominio del correo. |
+| RNF-002 | Tokens de sesión seguros | El sistema debe gestionar sesiones mediante tokens JWT firmados, con tiempo de expiración configurable. Las sesiones deben invalidarse al cerrar sesión o al detectar inactividad prolongada. |
+| RNF-003 | Control de roles y permisos (RBAC) | El sistema debe implementar control de acceso basado en roles (RBAC) para restringir las funcionalidades según el tipo de usuario: Jugador, Capitán, Organizador, Árbitro y Administrador. |
+| RNF-004 | Registro de auditoría | El sistema debe registrar las acciones relevantes de los usuarios (quién, qué acción, cuándo) para fines de auditoría y trazabilidad. Los registros no pueden ser modificados ni eliminados por usuarios regulares. Las acciones auditadas son: inicio de sesión, cambio de estado de pago, modificación de resultados de partidos y cambios de roles. |
+| RNF-005 | Gestión segura de archivos | Los comprobantes de pago y fotos subidas deben almacenarse de forma segura, accesibles únicamente por los roles autorizados. No deben ser públicamente accesibles mediante URL directa. |
+| RNF-006 | Restricción de archivos subidos | Los archivos de comprobante de pago y foto de perfil deben ser imágenes (JPG, PNG) o PDF, con un tamaño máximo de **5 MB** por archivo. |
+| RNF-007 | Trazabilidad del estado de inscripción | Cada cambio de estado de una inscripción (Pendiente → En Revisión → Aprobado / Rechazado) debe quedar registrado con marca de tiempo y el usuario que realizó la acción. |
+| RNF-008 | Backend Spring Boot por capas | El backend debe desarrollarse con Spring Boot separado en capas: controladores, servicios, repositorios y entidades. |
+| RNF-009 | API REST | El sistema debe exponer sus funcionalidades mediante una API REST desarrollada con Spring Boot, siguiendo convenciones estándar de verbos HTTP (`GET`, `POST`, `PUT`, `DELETE`) y códigos de respuesta HTTP. |
+| RNF-010 | Frontend React con TypeScript | El frontend debe desarrollarse como una aplicación web utilizando React con TypeScript. |
+| RNF-011 | Base de datos PostgreSQL | El sistema debe utilizar PostgreSQL como motor de base de datos relacional principal. |
+| RNF-012 | Microservicio de imágenes con MongoDB | El almacenamiento de imágenes (fotos de perfil, escudos de equipos y comprobantes de pago) debe gestionarse mediante un microservicio independiente en Spring Boot conectado a MongoDB. |
+| RNF-013 | Validación de integridad de datos | El sistema debe aplicar validaciones en la capa de negocio y en base de datos: un jugador no puede pertenecer a dos equipos, el número de jugadores por equipo debe estar entre 7 y 12, y más de la mitad deben pertenecer a los programas definidos. |
+| RNF-014 | Tiempo de respuesta de la API | Los endpoints de consulta frecuente (tabla de posiciones, lista de partidos, búsqueda de jugadores) deben responder en **menos de 2 segundos** bajo condiciones normales de uso. |
+| RNF-015 | Actualización automática de estadísticas | La tabla de posiciones y las estadísticas deben recalcularse automáticamente al registrar un resultado, sin intervención manual del organizador. |
+| RNF-016 | Generación inmediata de llaves eliminatorias | La generación de llaves eliminatorias (cuartos de final, semifinal y final) debe ejecutarse de forma automática e inmediata al activar la fase eliminatoria, sin tiempos de espera perceptibles. |
+| RNF-017 | Diseño responsive | La interfaz web debe ser responsive y adaptarse correctamente a dispositivos móviles, tablets y escritorio para facilitar el acceso desde cualquier dispositivo. |
+| RNF-018 | Despliegue en contenedores Docker | El sistema debe estar completamente dockerizado, con contenedores independientes para el backend, frontend, base de datos PostgreSQL y MongoDB, orquestados mediante Docker Compose para facilitar su despliegue en cualquier entorno. |
+| RNF-019 | Mantenibilidad del código | El código debe seguir los patrones de diseño definidos por el equipo, estar documentado en sus componentes principales y estructurado con Maven, facilitando la incorporación de nuevos integrantes al proyecto. |
+| RNF-020 | Disponibilidad durante el torneo activo | El sistema debe estar disponible durante todo el periodo activo del torneo (estado **En Progreso**). Debe contar con respaldo periódico de la base de datos que permita restaurar el estado en caso de falla sin pérdida de datos. |
+| RNF-021 | Pipeline de integración continua | El proyecto debe contar con un pipeline de CI/CD configurado en GitHub Actions que ejecute automáticamente la compilación y las pruebas unitarias ante cada Pull Request hacia la rama `develop`. |
 
 ---
 
-# 🏗 Tecnologías del Sistema
+## 📊 6. Diagramas
+ 
+- [Diagrama de Contexto](https://github.com/I-am-Cristian/TECHCUP-FUTBOL-BACKEND/blob/develop/docs/images/DiagramaContexto.png)
+- Diagrama de Clases UML *(en construcción)*
+- Diagramas de Casos de Uso *(en construcción)*
+- [Mockup y flujo de navegación](https://enjoy-slush-87404811.figma.site/)
 
-El sistema se desarrollará con la siguiente arquitectura tecnológica:
+---
 
-- **Backend:** Spring Boot
-- **API:** REST
-- **Frontend:** React + Typescript
-- **Base de datos:** PostgreSQL
+## 🏗️ 6. Arquitectura Tecnológica
+ 
+| Componente | Tecnología |
+|------------|------------|
+| Backend | Spring Boot (Java 17, Maven) |
+| API | REST — Spring Boot |
+| Frontend | React + TypeScript |
+| Base de datos principal | PostgreSQL |
+| Almacenamiento de imágenes | MongoDB (microservicio independiente) |
+| Seguridad | Spring Security + JWT |
+| Contenedores | Docker + Docker Compose |
+| CI/CD | GitHub Actions |
+| Gestión de proyecto | Jira (Scrum + Kanban) |
+| Diseño UI | Figma |
 
 ---
 
@@ -162,6 +173,8 @@ TECHCUP busca transformar la organización del torneo universitario de un proces
 - la transparencia en resultados
 - la comunicación entre participantes
 - la gestión de equipos y partidos
-# Mockup
-https://enjoy-slush-87404811.figma.site/
+
 ---
+
+*Documento elaborado por el equipo de desarrollo — DOSW Company*  
+*Escuela Colombiana de Ingeniería Julio Garavito*
