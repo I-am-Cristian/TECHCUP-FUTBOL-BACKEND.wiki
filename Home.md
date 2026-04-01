@@ -147,13 +147,13 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 | Campo | Descripción |
 |---|---|
 | ID | RF-06 |
-| Nombre del requerimiento | Crear perfil deportivo |
-| Descripción | El sistema debe permitir a un jugador registrado crear su perfil deportivo indicando posición de juego, número dorsal y semestre, si es estudiante. |
-| Precondiciones | Para que el sistema cumpla con este requerimiento, el jugador debe estar autenticado y no tener un perfil deportivo creado previamente. |
-| Actor | Jugador |
-| Flujo principal | 1. El jugador accede al módulo de perfil deportivo. <br> 2. Ingresa su posición, dorsal y semestre. <br> 3. El sistema valida la información ingresada. <br> 4. El sistema registra el perfil deportivo del jugador. |
+| Nombre del requerimiento | Consultar una log de auditoria |
+| Descripción | El sistema debe permitir al administrador consultar un log de auditoria. |
+| Precondiciones | Para que el sistema cumpla con este requerimiento, el administrador debe estar autenticado y debe existir el registro del log de auditoria. |
+| Actor | Administrador |
+| Flujo principal | 1. El administrador ingresa al modulo de logs de auditoria. <br> 2. Selecciona el log que desee consultar. <br> 3. El sistema que en efecto sea el administrador. <br> 4. El sistema muestra la información detallada del log de auditoria. |
 | Diagrama de caso de uso | Imagen y link del caso de uso **Crear perfil deportivo**. |
-| Poscondiciones | Se espera como resultado que el jugador tenga su perfil deportivo registrado en la plataforma. |
+| Poscondiciones | Se espera como resultado que el administrador haya podido consultar el log deseado y con la información pertinente. |
 
 ---
 
@@ -399,7 +399,7 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-22 |
+| ID | RF-23 |
 | Nombre del requerimiento | Validar inicio del torneo |
 | Descripción | El sistema solo debe permitir iniciar un torneo si existen al menos dos equipos con pago en estado **Aprobado**. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, deben existir inscripciones registradas para el torneo. |
