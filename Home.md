@@ -162,6 +162,21 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 | Campo | Descripción |
 |---|---|
 | ID | RF-07 |
+| Nombre del requerimiento | Crear perfil deportivo |
+| Descripción | El sistema debe permitir a un jugador registrado crear su perfil deportivo indicando posición de juego, número dorsal y semestre, si es estudiante. |
+| Precondiciones | Para que el sistema cumpla con este requerimiento, el jugador debe estar autenticado y no tener un perfil deportivo creado previamente. |
+| Actor | Jugador |
+| Flujo principal | 1. El jugador accede al módulo de perfil deportivo. <br> 2. Ingresa su posición, dorsal y semestre. <br> 3. El sistema valida la información ingresada. <br> 4. El sistema registra el perfil deportivo del jugador. |
+| Diagrama de caso de uso | Imagen y link del caso de uso **Crear perfil deportivo**. |
+| Poscondiciones | Se espera como resultado que el jugador tenga su perfil deportivo registrado en la plataforma. |
+
+---
+
+## 3.8 Requerimiento Funcional 8
+
+| Campo | Descripción |
+|---|---|
+| ID | RF-08 |
 | Nombre del requerimiento | Actualizar perfil deportivo |
 | Descripción | El sistema debe permitir a un jugador actualizar su perfil deportivo en cualquier momento. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el jugador debe estar autenticado y tener un perfil deportivo existente. |
@@ -172,11 +187,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.8 Requerimiento Funcional 8
+## 3.9 Requerimiento Funcional 9
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-08 |
+| ID | RF-09 |
 | Nombre del requerimiento | Subir foto de perfil |
 | Descripción | El sistema debe permitir a un jugador subir una foto de perfil en formato JPG, PNG o PDF con un tamaño máximo de 5 MB. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el jugador debe estar autenticado y seleccionar un archivo válido. |
@@ -187,11 +202,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.9 Requerimiento Funcional 9
+## 3.10 Requerimiento Funcional 10
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-09 |
+| ID | RF-10 |
 | Nombre del requerimiento | Marcar disponibilidad de jugador |
 | Descripción | El sistema debe permitir a un jugador sin equipo marcarse como disponible para ser contactado por capitanes. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el jugador debe estar autenticado y no pertenecer a ningún equipo activo. |
@@ -202,11 +217,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.10 Requerimiento Funcional 10
+## 3.11 Requerimiento Funcional 11
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-10 |
+| ID | RF-11 |
 | Nombre del requerimiento | Buscar jugadores disponibles |
 | Descripción | El sistema debe permitir a los capitanes buscar jugadores disponibles filtrando por posición de juego y semestre. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el capitán debe estar autenticado y deben existir jugadores disponibles registrados en la plataforma. |
@@ -217,11 +232,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.11 Requerimiento Funcional 11
+## 3.12 Requerimiento Funcional 12
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-11 |
+| ID | RF-12 |
 | Nombre del requerimiento | Crear equipo |
 | Descripción | El sistema debe permitir a un jugador registrado crear un equipo, asignándole nombre, escudo y colores de uniforme, adquiriendo automáticamente el rol de capitán de ese equipo. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el jugador debe estar autenticado y no pertenecer a otro equipo. |
@@ -232,11 +247,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.12 Requerimiento Funcional 12
+## 3.13 Requerimiento Funcional 13
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-12 |
+| ID | RF-13 |
 | Nombre del requerimiento | Invitar jugadores al equipo |
 | Descripción | El sistema debe permitir al capitán invitar jugadores a su equipo. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el capitán debe estar autenticado, tener un equipo creado y existir jugadores elegibles para invitar. |
@@ -245,11 +260,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 | Diagrama de caso de uso | Imagen y link del caso de uso **Invitar jugador al equipo**. |
 | Poscondiciones | Se espera como resultado que el jugador reciba una invitación pendiente para unirse al equipo. |
 
-## 3.13 Requerimiento Funcional 13
+## 3.14 Requerimiento Funcional 14
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-13 |
+| ID | RF-14 |
 | Nombre del requerimiento | Responder invitación de equipo |
 | Descripción | El sistema debe permitir a un jugador aceptar o rechazar una invitación para unirse a un equipo. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el jugador debe estar autenticado y tener al menos una invitación pendiente. |
@@ -260,11 +275,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.14 Requerimiento Funcional 14
+## 3.15 Requerimiento Funcional 15
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-14 |
+| ID | RF-15 |
 | Nombre del requerimiento | Validar cantidad y composición del equipo |
 | Descripción | El sistema debe validar que un equipo tenga mínimo 7 y máximo 12 jugadores, y que más de la mitad pertenezcan a los programas definidos. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el equipo debe tener jugadores registrados o estar en proceso de inscripción. |
@@ -275,11 +290,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.15 Requerimiento Funcional 15
+## 3.16 Requerimiento Funcional 16
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-15 |
+| ID | RF-16 |
 | Nombre del requerimiento | Restringir jugador a un solo equipo |
 | Descripción | El sistema no debe permitir que un jugador pertenezca a más de un equipo simultáneamente. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el jugador debe intentar unirse o ser agregado a un equipo. |
@@ -290,11 +305,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.16 Requerimiento Funcional 16
+## 3.17 Requerimiento Funcional 17
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-16 |
+| ID | RF-17 |
 | Nombre del requerimiento | Consultar información de equipos |
 | Descripción | El sistema debe permitir a cualquier usuario consultar los integrantes y la información de cualquier equipo participante. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, debe existir al menos un equipo registrado en la plataforma. |
@@ -305,11 +320,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.17 Requerimiento Funcional 17
+## 3.18 Requerimiento Funcional 18
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-17 |
+| ID | RF-18 |
 | Nombre del requerimiento | Organizar alineación del equipo |
 | Descripción | El sistema debe permitir al capitán organizar la alineación de su equipo antes de cada partido, seleccionando 7 titulares y marcando el resto como reservas. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el capitán debe estar autenticado, tener un equipo registrado y existir un partido programado. |
@@ -320,11 +335,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.18 Requerimiento Funcional 18
+## 3.19 Requerimiento Funcional 19
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-18 |
+| ID | RF-19 |
 | Nombre del requerimiento | Bloquear cambios en equipos con torneo activo |
 | Descripción | El sistema no debe permitir realizar cambios en los integrantes de un equipo una vez el torneo se encuentra en estado **Activo** o **En Progreso**. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el equipo debe estar asociado a un torneo en estado Activo o En Progreso. |
@@ -335,11 +350,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.19 Requerimiento Funcional 19
+## 3.20 Requerimiento Funcional 20
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-19 |
+| ID | RF-20 |
 | Nombre del requerimiento | Crear torneo |
 | Descripción | El sistema debe permitir al organizador crear un torneo con su información básica: nombre, fecha inicial, fecha final, cantidad de equipos y costo por equipo. El torneo se crea en estado **Borrador**. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el organizador debe estar autenticado y contar con permisos para gestionar torneos. |
@@ -350,11 +365,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.20 Requerimiento Funcional 20
+## 3.21 Requerimiento Funcional 21
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-20 |
+| ID | RF-21 |
 | Nombre del requerimiento | Configurar información del torneo |
 | Descripción | El sistema debe permitir al organizador definir el reglamento, fechas importantes, horarios de partidos, canchas y sanciones del torneo. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el torneo debe existir y el organizador debe tener permisos de edición. |
@@ -365,11 +380,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.21 Requerimiento Funcional 21
+## 3.22 Requerimiento Funcional 22
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-21 |
+| ID | RF-22 |
 | Nombre del requerimiento | Cambiar estado del torneo |
 | Descripción | El sistema debe permitir al organizador cambiar el estado del torneo a través de su ciclo de vida: **Borrador → Activo → En Progreso → Finalizado**. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el torneo debe existir y cumplir con las condiciones necesarias para cada transición. |
@@ -380,7 +395,7 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.22 Requerimiento Funcional 22
+## 3.23 Requerimiento Funcional 23
 
 | Campo | Descripción |
 |---|---|
@@ -395,11 +410,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.23 Requerimiento Funcional 23
+## 3.24 Requerimiento Funcional 24
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-23 |
+| ID | RF-24 |
 | Nombre del requerimiento | Consultar información pública del torneo |
 | Descripción | El sistema debe permitir a cualquier usuario autenticado consultar la información pública del torneo: reglamento, fechas, equipos participantes y calendario de partidos. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, debe existir al menos un torneo registrado en la plataforma. |
@@ -410,11 +425,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.24 Requerimiento Funcional 24
+## 3.25 Requerimiento Funcional 25
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-24 |
+| ID | RF-25 |
 | Nombre del requerimiento | Inscribir equipo en torneo |
 | Descripción | El sistema debe permitir al capitán inscribir su equipo en un torneo activo subiendo el comprobante de pago. La inscripción inicia en estado **Pendiente**. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el capitán debe estar autenticado, el torneo debe estar activo y el equipo debe cumplir con las condiciones mínimas de inscripción. |
@@ -423,11 +438,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 | Diagrama de caso de uso | Pendiente de anexar imagen y link del diagrama correspondiente. |
 | Poscondiciones | Se espera como resultado que el equipo quede inscrito en el torneo con estado Pendiente. |
 
-## 3.25 Requerimiento Funcional 25
+## 3.26 Requerimiento Funcional 26
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-25 |
+| ID | RF-26 |
 | Nombre del requerimiento | Consultar comprobantes pendientes |
 | Descripción | El sistema debe permitir al organizador consultar una bandeja con los comprobantes de pago pendientes de revisión. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el organizador debe estar autenticado y deben existir inscripciones con comprobantes cargados. |
@@ -438,11 +453,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.26 Requerimiento Funcional 26
+## 3.27 Requerimiento Funcional 27
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-26 |
+| ID | RF-27 |
 | Nombre del requerimiento | Gestionar estado de inscripción |
 | Descripción | El sistema debe permitir al organizador cambiar el estado de una inscripción: **Pendiente → En Revisión → Aprobado / Rechazado**. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el organizador debe estar autenticado y la inscripción debe existir en el sistema. |
@@ -453,11 +468,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.27 Requerimiento Funcional 27
+## 3.28 Requerimiento Funcional 28
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-27 |
+| ID | RF-28 |
 | Nombre del requerimiento | Auditar cambios de estado de inscripción |
 | Descripción | El sistema debe registrar en el log de auditoría cada cambio de estado de una inscripción, con marca de tiempo y el usuario que realizó la acción. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, debe existir una modificación de estado sobre una inscripción. |
@@ -468,11 +483,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.28 Requerimiento Funcional 28
+## 3.29 Requerimiento Funcional 29
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-28 |
+| ID | RF-29 |
 | Nombre del requerimiento | Restringir participación a equipos aprobados |
 | Descripción | El sistema debe permitir participar en el torneo únicamente a los equipos con inscripción en estado **Aprobado**. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, deben existir equipos inscritos en el torneo. |
@@ -483,11 +498,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.29 Requerimiento Funcional 29
+## 3.30 Requerimiento Funcional 30
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-29 |
+| ID | RF-30 |
 | Nombre del requerimiento | Generar partidos automáticamente |
 | Descripción | El sistema debe generar automáticamente los partidos de la fase de grupos al iniciar el torneo. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el torneo debe pasar a estado **En Progreso** y existir equipos aprobados suficientes. |
@@ -498,11 +513,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.30 Requerimiento Funcional 30
+## 3.31 Requerimiento Funcional 31
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-30 |
+| ID | RF-31 |
 | Nombre del requerimiento | Asignar árbitro a partido |
 | Descripción | El sistema debe permitir al organizador asignar un árbitro a cada partido. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el organizador debe estar autenticado, el partido debe existir y el árbitro debe estar registrado en el sistema. |
@@ -513,11 +528,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.31 Requerimiento Funcional 31
+## 3.32 Requerimiento Funcional 32
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-31 |
+| ID | RF-32 |
 | Nombre del requerimiento | Consultar partidos asignados al árbitro |
 | Descripción | El sistema debe permitir al árbitro consultar los detalles de los partidos que tiene asignados: fecha, hora, cancha y equipos. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el árbitro debe estar autenticado y tener partidos asignados. |
@@ -528,11 +543,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.32 Requerimiento Funcional 32
+## 3.33 Requerimiento Funcional 33
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-32 |
+| ID | RF-33 |
 | Nombre del requerimiento | Registrar resultado del partido |
 | Descripción | El sistema debe permitir al organizador registrar el marcador, goleadores y tarjetas amarillas y rojas de un partido. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el organizador debe estar autenticado y el partido debe existir en el sistema. |
@@ -543,11 +558,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.33 Requerimiento Funcional 33
+## 3.34 Requerimiento Funcional 34
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-33 |
+| ID | RF-34 |
 | Nombre del requerimiento | Consultar alineaciones de partido |
 | Descripción | El sistema debe permitir a cualquier usuario consultar las alineaciones de los equipos participantes en un partido. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el partido debe existir y las alineaciones deben haber sido registradas. |
@@ -558,11 +573,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.34 Requerimiento Funcional 34
+## 3.35 Requerimiento Funcional 35
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-34 |
+| ID | RF-35 |
 | Nombre del requerimiento | Actualizar tabla de posiciones |
 | Descripción | El sistema debe calcular y actualizar automáticamente la tabla de posiciones al registrar el resultado de un partido, mostrando partidos jugados, ganados, empatados, perdidos, goles a favor, goles en contra, diferencia de gol y puntos. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, debe existir al menos un resultado de partido registrado en el torneo. |
@@ -573,11 +588,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.35 Requerimiento Funcional 35
+## 3.36 Requerimiento Funcional 36
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-35 |
+| ID | RF-36 |
 | Nombre del requerimiento | Generar llaves eliminatorias |
 | Descripción | El sistema debe generar automáticamente las llaves eliminatorias, como cuartos de final, semifinal y final, al activar la fase eliminatoria del torneo. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el torneo debe haber definido los equipos clasificados a la fase eliminatoria. |
@@ -588,11 +603,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.36 Requerimiento Funcional 36
+## 3.37 Requerimiento Funcional 37
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-36 |
+| ID | RF-37 |
 | Nombre del requerimiento | Consultar estadísticas del torneo |
 | Descripción | El sistema debe permitir consultar las estadísticas del torneo, incluyendo máximos goleadores, historial de partidos y resultados por equipo. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, deben existir partidos jugados y resultados registrados. |
@@ -603,11 +618,11 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.37 Requerimiento Funcional 37
+## 3.38 Requerimiento Funcional 38
 
 | Campo | Descripción |
 |---|---|
-| ID | RF-37 |
+| ID | RF-38 |
 | Nombre del requerimiento | Consultar log de auditoría |
 | Descripción | El sistema debe permitir al administrador consultar el log de auditoría con todas las acciones registradas. |
 | Precondiciones | Para que el sistema cumpla con este requerimiento, el administrador debe estar autenticado y deben existir registros de auditoría almacenados. |
