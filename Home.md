@@ -618,21 +618,6 @@ Los requerimientos funcionales describen las acciones que el sistema debe realiz
 
 ---
 
-## 3.38 Requerimiento Funcional 38
-
-| Campo | Descripción |
-|---|---|
-| ID | RF-38 |
-| Nombre del requerimiento | Consultar log de auditoría |
-| Descripción | El sistema debe permitir al administrador consultar el log de auditoría con todas las acciones registradas. |
-| Precondiciones | Para que el sistema cumpla con este requerimiento, el administrador debe estar autenticado y deben existir registros de auditoría almacenados. |
-| Actor | Administrador |
-| Flujo principal | 1. El administrador accede al módulo de auditoría. <br> 2. El sistema consulta los registros almacenados. <br> 3. El sistema muestra el listado de acciones registradas con sus detalles. |
-| Diagrama de caso de uso | Pendiente de anexar imagen y link del diagrama correspondiente. |
-| Poscondiciones | Se espera como resultado que el administrador pueda revisar la trazabilidad de acciones del sistema. |
-
----
-
 ## 🧩 4. Requerimientos No Funcionales
  
 Los requerimientos no funcionales describen las características de calidad, restricciones técnicas y atributos del sistema.
